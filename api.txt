@@ -1,0 +1,30 @@
+============================================================
+LAB 4B - RAILS API POSTMAN REQUESTS
+============================================================
+
+1) CREATE NEW USER (POST)
+------------------------------------------------------------
+URL: http://127.0.0.1:3000/users
+Headers: Content-Type: application/json
+
+Body (JSON):
+{
+  "name": "Nancy Youssef",
+  "email": "nancy@example.com"
+}
+
+------------------------------------------------------------
+
+2) CREATE NEW POST (POST)
+------------------------------------------------------------
+URL: http://127.0.0.1:3000/posts
+Headers: Content-Type: application/json
+
+Body (JSON):
+{
+  "title": "My First API Post",
+  "content": "Testing Rails API mode with Postman",
+  "user_id": 1
+}
+
+============================================================
